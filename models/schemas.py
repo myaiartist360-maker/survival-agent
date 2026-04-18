@@ -24,5 +24,7 @@ class ConfigResponse(BaseModel):
     gemini_api_key: str
     openrouter_api_key: str
     ollama_base_url: str
+    coinbase_api_key: str
+    coinbase_api_secret: str
     model_name: str
     loop_interval: float

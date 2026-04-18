@@ -20,7 +20,7 @@ def get_status(db: Session = Depends(get_db)):
 
 @router.get("/logs", response_model=list[schemas.LogResponse])
 def get_logs(db: Session = Depends(get_db)):
-    logs = state_manager.get_logs(db, limit=50)
+    logs = state_manager.get_logs(db, limit=1000)
     return logs
 
 @router.post("/start")

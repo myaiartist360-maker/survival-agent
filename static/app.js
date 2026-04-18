@@ -153,6 +153,8 @@ async function loadConfig() {
     document.getElementById('conf-openai').value = data.openai_api_key;
     document.getElementById('conf-gemini').value = data.gemini_api_key;
     document.getElementById('conf-openrouter').value = data.openrouter_api_key;
+    document.getElementById('conf-coinbase-key').value = data.coinbase_api_key;
+    document.getElementById('conf-coinbase-secret').value = data.coinbase_api_secret;
     document.getElementById('conf-ollama').value = data.ollama_base_url;
     document.getElementById('conf-model').value = data.model_name;
     document.getElementById('conf-interval').value = data.loop_interval;
@@ -165,6 +167,8 @@ document.getElementById('config-form').addEventListener('submit', async (e) => {
         openai_api_key: document.getElementById('conf-openai').value,
         gemini_api_key: document.getElementById('conf-gemini').value,
         openrouter_api_key: document.getElementById('conf-openrouter').value,
+        coinbase_api_key: document.getElementById('conf-coinbase-key').value,
+        coinbase_api_secret: document.getElementById('conf-coinbase-secret').value,
         ollama_base_url: document.getElementById('conf-ollama').value,
         model_name: document.getElementById('conf-model').value,
         loop_interval: parseFloat(document.getElementById('conf-interval').value) || 5.0

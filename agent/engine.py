@@ -47,7 +47,7 @@ class AgentEngine:
                 action_name = await asyncio.to_thread(decide_action, config, state.money, logs)
                 
                 # 4. Execute action
-                profit = execute_action(action_name)
+                profit = execute_action(config, action_name)
                 
                 # 5. Store result
                 state_manager.add_log_and_profit(db, action_name, profit)

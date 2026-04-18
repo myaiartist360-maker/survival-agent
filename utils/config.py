@@ -10,6 +10,8 @@ class AppConfig(BaseModel):
     gemini_api_key: str = ""
     openrouter_api_key: str = ""
     ollama_base_url: str = "http://localhost:11434"
+    coinbase_api_key: str = ""
+    coinbase_api_secret: str = ""
     model_name: str = "gpt-3.5-turbo"
     loop_interval: float = 5.0
 
